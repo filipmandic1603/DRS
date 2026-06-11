@@ -1,0 +1,19 @@
+.topic-container {
+    width: 500px; /* Prilagodite vrednost prema potrebi */
+    border: 1px solid #ccc; /* Dodajte border ako želite */
+    padding: 15px; /* Dodajte padding za bolji izgled */
+    margin: 10px; /* Dodajte margin za razmak između tema */
+    background-color: #102a53;
+    color: white; 
+}
+
+.topic-header,  
+.topic-footer {
+    width: 100%; /* Da bi se elementi unutar containera raširili na širinu containera */
+}
+
+.topic-body {
+    margin-top: 10px; /* Dodajte margin između headera i tela */
+}
+
+/* Dodajte ovde ostale stilove prema potrebi */
